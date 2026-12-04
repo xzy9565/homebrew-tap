@@ -1,21 +1,21 @@
 class TokenMonitor < Formula
   desc "Native terminal dashboard for AI subscriptions, quotas, and token ledgers"
   homepage "https://github.com/xzy9565/token-monitor"
-  version "0.2.17"
+  version "0.2.18"
   license "MIT"
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/xzy9565/token-monitor/releases/download/v0.2.17/token-monitor-aarch64-apple-darwin.tar.gz"
-      sha256 "f720c65c37d084eefc4a698122b01fcf52f655353de8f8c25b281e233884a290"
+      url "https://github.com/xzy9565/token-monitor/releases/download/v0.2.18/token-monitor-aarch64-apple-darwin.tar.gz"
+      sha256 "f7c8cd0836908cf47a4a18e2779dda50874ff35f2c3cbab744952cb90fe37025"
     else
-      url "https://github.com/xzy9565/token-monitor/releases/download/v0.2.17/token-monitor-x86_64-apple-darwin.tar.gz"
-      sha256 "68667dfda66d6a522c2e4dca9e58350d3d634de6165aae94b63df7753e2a08a8"
+      url "https://github.com/xzy9565/token-monitor/releases/download/v0.2.18/token-monitor-x86_64-apple-darwin.tar.gz"
+      sha256 "d27a784d43288dc498e5452d7dbc7ea1b8550c4413956bb544d83a8d8d2a2a7e"
     end
   elsif OS.linux?
     if Hardware::CPU.intel?
-      url "https://github.com/xzy9565/token-monitor/releases/download/v0.2.17/token-monitor-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e93a66b57bdaef0715abcaf77a5342add81dfb4d439247d232460ed77f3116e0"
+      url "https://github.com/xzy9565/token-monitor/releases/download/v0.2.18/token-monitor-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "217e8a1b89f8211a1b9d39ee8ba4fa5581855cb9622489d3bd878cef5e893dc2"
     end
   end
 
